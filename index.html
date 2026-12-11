@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#172b4d">
+<title>Stok</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px system-ui,Segoe UI,Arial,sans-serif;background:#f2f4f8;color:#172b4d;-webkit-text-size-adjust:100%}
+header{background:#172b4d;color:#fff;padding:10px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header img{height:32px;max-width:120px;object-fit:contain}header b{flex:1;font-size:15px}header button{background:#ffffff22;color:#fff;border:0;border-radius:8px;padding:8px 10px;font-size:14px}
+main{padding:12px;max-width:760px;margin:0 auto}.box{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0001}
+h2{margin:0 0 8px;font-size:18px}p{margin:6px 0}.mut{color:#5d6b82;font-size:13px}.err{color:#a61b1b}
+input{width:100%;padding:12px;border:1px solid #c5cfdf;border-radius:10px;font-size:16px;margin:4px 0 10px;background:#fff}
+button.p{width:100%;padding:13px;border:0;border-radius:10px;background:#1b4fd6;color:#fff;font-size:16px;font-weight:600}
+button.s{padding:10px 14px;border:1px solid #c5cfdf;border-radius:10px;background:#fff;font-size:15px}
+.bar{display:flex;gap:8px;margin-bottom:10px}.bar input{margin:0;flex:1}.bar button{flex:none}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{flex:1;padding:10px;border:0;border-radius:10px;background:#e1e7f2;font-size:15px}.tabs .on{background:#172b4d;color:#fff}
+.row{background:#fff;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 2px #0001}
+.row .t{flex:1;min-width:0}.row b{display:block}.row small{color:#5d6b82;display:block;overflow:hidden;text-overflow:ellipsis}
+.row .m{text-align:right;font-weight:700;font-size:17px;white-space:nowrap}.row .m small{font-weight:400}
+.res{background:#fff6c9}.zero{opacity:.55}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 5px;border-bottom:1px solid #e3e8f1;text-align:left}td.r,th.r{text-align:right}
+#cam{position:fixed;inset:0;background:#000;z-index:20;display:none;flex-direction:column}
+#cam video{flex:1;width:100%;object-fit:cover;min-height:0}#cam .fr{position:absolute;left:8%;right:8%;top:30%;height:22%;border:3px solid #7dffb0;border-radius:12px;pointer-events:none}
+#cam .ct{position:absolute;bottom:0;left:0;right:0;padding:14px;background:#000a;color:#fff;display:flex;gap:10px;align-items:center}#cam .ct span{flex:1;font-size:14px}
+.sheet{position:fixed;inset:0;background:#0007;z-index:10;display:none;align-items:flex-end}.sheet>div{background:#f2f4f8;width:100%;max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:14px;max-width:760px;margin:0 auto}
+.chip{display:inline-block;background:#e1e7f2;border-radius:12px;padding:2px 9px;font-size:13px;margin-right:4px}
+</style></head><body>
+<header><img id="logo" src="icon-192.png" alt=""><b>Stok</b><button id="refresh" hidden>Yenile</button><button id="out" hidden>Çıkış</button></header>
+<main id="main"></main>
+<div id="cam"><video id="vid" playsinline muted></video><div class="fr"></div><div class="ct"><span id="camst">Barkodu çerçeveye getirin</span><button class="s" id="camx">Kapat</button></div></div>
+<div class="sheet" id="sheet"><div id="sbody"></div></div>
+<script src="ayar.js"></script><script src="code128.js"></script><script src="app.js"></script>
+</body></html>
