@@ -4,12 +4,16 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#172b4d">
 <title>Stok</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Stok">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
-*{box-sizing:border-box}body{margin:0;font:16px system-ui,Segoe UI,Arial,sans-serif;background:#f2f4f8;color:#172b4d;-webkit-text-size-adjust:100%}
-header{background:#172b4d;color:#fff;padding:10px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+*{box-sizing:border-box}html,body{height:100%;overflow:hidden;overscroll-behavior:none}body{display:flex;flex-direction:column;height:100dvh;margin:0;font:16px system-ui,Segoe UI,Arial,sans-serif;background:#f2f4f8;color:#172b4d;-webkit-text-size-adjust:100%}
+header{flex:none;background:#172b4d;color:#fff;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top));display:flex;align-items:center;gap:10px;z-index:5}
 header img{height:32px;max-width:120px;object-fit:contain}header b{flex:1;font-size:15px}header button{background:#ffffff22;color:#fff;border:0;border-radius:8px;padding:8px 10px;font-size:14px}
-main{padding:12px;max-width:760px;margin:0 auto}.box{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0001}
+main{flex:1;min-height:0;width:100%;max-width:760px;margin:0 auto;padding:12px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}main.fix{display:flex;flex-direction:column;overflow:hidden;padding-bottom:0}
+#top{flex:none}#list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;padding-bottom:max(14px,env(safe-area-inset-bottom));position:relative}#ptr{text-align:center;color:#5d6b82;font-size:13px;height:0;overflow:hidden;transition:height .15s}
+.lv{display:flex;gap:5px;margin:2px 0 8px}.lv button{flex:1;border:0;border-radius:10px;padding:8px 2px;background:#e1e7f2;font-size:13px;color:#172b4d}.lv .on{background:#1b4fd6;color:#fff}.lv small{display:block;opacity:.8;font-size:11px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.chips span{background:#d6e2ff;border-radius:14px;padding:5px 10px;font-size:13px}.sel{outline:2px solid #1b4fd6}.box{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0001}
 h2{margin:0 0 8px;font-size:18px}p{margin:6px 0}.mut{color:#5d6b82;font-size:13px}.err{color:#a61b1b}
 input{width:100%;padding:12px;border:1px solid #c5cfdf;border-radius:10px;font-size:16px;margin:4px 0 10px;background:#fff}
 button.p{width:100%;padding:13px;border:0;border-radius:10px;background:#1b4fd6;color:#fff;font-size:16px;font-weight:600}
