@@ -19,7 +19,7 @@ input{width:100%;padding:12px;border:1px solid #c5cfdf;border-radius:10px;font-s
 button.p{width:100%;padding:13px;border:0;border-radius:10px;background:#1b4fd6;color:#fff;font-size:16px;font-weight:600}
 button.s{padding:10px 14px;border:1px solid #c5cfdf;border-radius:10px;background:#fff;font-size:15px}
 .bar{display:flex;gap:8px;margin-bottom:10px}.bar input{margin:0;flex:1}.bar button{flex:none}
-.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{flex:1;padding:10px;border:0;border-radius:10px;background:#e1e7f2;font-size:15px}.tabs .on{background:#172b4d;color:#fff}
+.tabs{display:flex;gap:6px;margin-bottom:10px}.tabs button{flex:1;padding:10px 4px;border:0;border-radius:10px;background:#e1e7f2;font-size:15px}.tabs .on{background:#172b4d;color:#fff}
 .row{background:#fff;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 2px #0001}
 .row .t{flex:1;min-width:0}.row b{display:block}.row small{color:#5d6b82;display:block;overflow:hidden;text-overflow:ellipsis}
 .row .m{text-align:right;font-weight:700;font-size:17px;white-space:nowrap}.row .m small{font-weight:400}
@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:7px 5px;b
 </style></head><body>
 <header><img id="logo" src="icon-192.png" alt=""><b>Stok</b><button id="refresh" hidden>Yenile</button><button id="out" hidden>Çıkış</button></header>
 <main id="main"></main>
-<div id="cam"><video id="vid" playsinline muted></video><div class="fr"></div><div class="ct"><span id="camst">Barkodu çerçeveye getirin</span><button class="s" id="camx">Kapat</button></div></div>
+<div id="cam"><video id="vid" playsinline muted></video><div class="fr"></div><div class="ct"><span id="camst">Barkodu çerçeveye getirin</span><button class="s" id="torch" style="display:none">🔦</button><button class="s" id="camx">Kapat</button></div></div>
 <div class="sheet" id="sheet"><div id="sbody"></div></div>
-<script src="ayar.js"></script><script src="code128.js"></script><script src="app.js"></script>
+<script src="zxing.min.js"></script><script src="ayar.js"></script><script src="code128.js"></script><script src="app.js"></script>
 </body></html>
